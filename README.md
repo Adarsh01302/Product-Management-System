@@ -62,20 +62,4 @@ A comprehensive Product Management System built with PHP, designed to streamline
 - Process orders and update statuses.
 - Generate reports and analytics.
 
-## 🤝 Contributing
-
-Contributions are welcome!  
-Fork the repo, make changes, and create a pull request.
-
-## 📄 License
-
-Open-source project.  
-Feel free to use, modify, and distribute for personal or commercial purposes.
-
-## 📬 Contact
-
-- **Author:** [Adarsh01302](https://github.com/Adarsh01302)
-
----
-
 Enjoy efficient product management with this PHP-based system!
